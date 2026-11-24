@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.6.0
+
+Ships [ha-mcp-server 2.6.0](https://github.com/driin0/ha-mcp-server/blob/main/CHANGELOG.md).
+
+`get_history` returns the window it was asked for: any window longer than a
+day used to return only its first day, and nothing at all once it began
+before the recorder's retention. New tools manage categories
+(`list_categories`, `create_category`, `update_category`, `delete_category`,
+`set_entity_category`, `bulk_set_entity_category`), edit a dashboard one path
+at a time with guards against touching the wrong card (`patch_dashboard`,
+`find_dashboard_cards`, `get_dashboard_outline`), and read the core log
+through the Supervisor (`get_core_logs`) and the system log
+(`get_system_log`). `set_entity_labels` and `bulk_set_entity_labels` refuse
+label ids that do not exist instead of reporting a label Home Assistant
+silently dropped.
+
 ## 2.5.0
 
 Ships [ha-mcp-server 2.5.0](https://github.com/driin0/ha-mcp-server/blob/main/CHANGELOG.md).
