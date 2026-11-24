@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.5.0
+
+Ships [ha-mcp-server 2.5.0](https://github.com/driin0/ha-mcp-server/blob/main/CHANGELOG.md).
+
+Two new tools read and edit a UI-created template helper in place:
+`get_template_helper` returns its template type and the current value of
+every field; `update_template_helper` changes only the fields it is given and
+keeps entry_id, entity_id, history, labels and icon. Both take an entry_id or
+the entity_id of one of the helper's entities. Before, fixing a template
+helper meant deleting and recreating it.
+
 ## 2.4.1
 
 Ships [ha-mcp-server 2.4.1](https://github.com/driin0/ha-mcp-server/blob/main/CHANGELOG.md).
