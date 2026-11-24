@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.6.1
+
+Ships [ha-mcp-server 2.6.1](https://github.com/driin0/ha-mcp-server/blob/main/CHANGELOG.md).
+
+`get_core_logs` did not recognise the log format Home Assistant OS writes -
+the timestamp carries a UTC offset - so the whole log became one record and
+a filtered call returned hundreds of kilobytes. It now splits the log into
+its records, and caps the output size (`max_chars`, default 40000).
+
 ## 2.6.0
 
 Ships [ha-mcp-server 2.6.0](https://github.com/driin0/ha-mcp-server/blob/main/CHANGELOG.md).
