@@ -9,7 +9,8 @@ pannello laterale di Home Assistant.
 - **Stato** — connessione WAN, IP pubblico v4/v6, grafico di banda in tempo
   reale, storico da RRD, porte LAN dello switch, log degli eventi di linea
 - **DHCP statici** — lease con stato online/offline, ricerca, ordinamento,
-  export CSV/JSON/Markdown
+  export CSV/JSON/Markdown; rotte statiche IPv4 (firmware con API 16 o
+  successiva)
 - **Dispositivi** — device LAN con vendor, tipo, qualità del collegamento
   (Ethernet o Wi-Fi con dBm) e Wake on LAN
 - **Port forwarding** — regole con toggle, verifica delle porte dall'esterno

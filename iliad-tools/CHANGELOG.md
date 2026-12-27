@@ -1,5 +1,18 @@
 # Changelog
 
+## 1.1.0
+
+Distribuisce `ghcr.io/driin0/iliad-tools:1.1.0`.
+
+Le rotte statiche dell'iliadbox si gestiscono dal portale, in una sezione del
+tab DHCP: creazione, modifica, attivazione, disattivazione ed eliminazione.
+
+Serve un firmware iliadbox con **API 16** o successiva. Con uno più vecchio la
+sezione lo dice, e il resto funziona come prima.
+
+Note complete nel
+[CHANGELOG del progetto](https://github.com/driin0/iliad-tools/blob/main/CHANGELOG.md).
+
 ## 1.0.2
 
 Distribuisce `ghcr.io/driin0/iliad-tools:1.0.2`.
